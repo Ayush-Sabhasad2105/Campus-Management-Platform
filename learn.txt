@@ -1,0 +1,9 @@
+1. mongoose keeps the schema in databse very strict, SO if a user tries to login with anything else apart from what is defined he is gonna give error.
+2. Controller contains the logic, basically what to do when client sends a request.
+3. Routes is for saying which Controller to run for which URL
+4. Route → Controller → Model → MongoDB → Back to Client
+    This is the entire Express-Mongoose pipeline.
+
+5. module.exports returns object whereas exports is just a reference.
+6. Salt - Generate a random string of characters (complexity level 10) to mix into this specific user's password before we lock it away.
+7. 
